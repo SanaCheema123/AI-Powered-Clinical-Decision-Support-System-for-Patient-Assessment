@@ -1,0 +1,1 @@
+Symptoms + Notes -> NLP Preprocessing -> TF-IDF -> Similar Patients -> Risk -> Therapy Recommendation -> Report

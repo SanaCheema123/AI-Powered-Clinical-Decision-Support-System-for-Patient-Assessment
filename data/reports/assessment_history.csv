@@ -1,0 +1,2 @@
+patient_input,risk_level,recommended_department,therapy_recommendation,similarity_score
+"fatigue, dizziness, shortness of breath",High,Cardiology,"blood pressure monitoring, salt restriction, antihypertensive therapy, exercise plan",0.426
