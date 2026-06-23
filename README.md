@@ -1,4 +1,5 @@
 # 🩺 AI-Powered Clinical Decision Support System for Patient Assessment and Personalized Therapy Recommendations
+[screen-capture.webm](https://github.com/user-attachments/assets/b74eac79-4b8f-4d14-a320-08b3e8af82fc)
 
 ## 📌 Project Overview
 
